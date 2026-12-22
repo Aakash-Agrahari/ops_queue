@@ -1,0 +1,105 @@
+{
+  "agents": [
+    {
+      "id": "A1",
+      "name": "Anika",
+      "skills": [
+        "api",
+        "ui"
+      ],
+      "capacity": 4
+    },
+    {
+      "id": "A2",
+      "name": "Dev",
+      "skills": [
+        "api",
+        "data"
+      ],
+      "capacity": 5
+    },
+    {
+      "id": "A3",
+      "name": "Mira",
+      "skills": [
+        "ui",
+        "data"
+      ],
+      "capacity": 3
+    }
+  ],
+  "requests": [
+    {
+      "id": "R101",
+      "title": "Production API timeout",
+      "priority": 1,
+      "skill": "api",
+      "effortPoints": 3,
+      "createdAt": "2026-11-10T09:00:00Z"
+    },
+    {
+      "id": "R102",
+      "title": "Dashboard layout broken",
+      "priority": 2,
+      "skill": "ui",
+      "effortPoints": 2,
+      "createdAt": "2026-11-10T09:10:00Z"
+    },
+    {
+      "id": "R103",
+      "title": "Daily export failing",
+      "priority": 1,
+      "skill": "data",
+      "effortPoints": 2,
+      "createdAt": "2026-11-10T09:20:00Z"
+    },
+    {
+      "id": "R104",
+      "title": "Add API filter",
+      "priority": 3,
+      "skill": "api",
+      "effortPoints": 1,
+      "createdAt": "2026-11-10T09:30:00Z"
+    },
+    {
+      "id": "R105",
+      "title": "Security review request",
+      "priority": 1,
+      "skill": "security",
+      "effortPoints": 1,
+      "createdAt": "2026-11-10T09:40:00Z"
+    },
+    {
+      "id": "R106",
+      "title": "API retry handling",
+      "priority": 2,
+      "skill": "api",
+      "effortPoints": 3,
+      "createdAt": "2026-11-10T09:50:00Z"
+    },
+    {
+      "id": "R107",
+      "title": "Mobile navigation issue",
+      "priority": 2,
+      "skill": "ui",
+      "effortPoints": 2,
+      "createdAt": "2026-11-10T10:00:00Z"
+    },
+    {
+      "id": "R108",
+      "title": "Data cleanup",
+      "priority": 2,
+      "skill": "data",
+      "effortPoints": 3,
+      "createdAt": "2026-11-10T10:10:00Z"
+    },
+    {
+      "id": "R109",
+      "title": "Export field mapping",
+      "priority": 3,
+      "skill": "data",
+      "effortPoints": 1,
+      "createdAt": "2026-11-10T10:20:00Z"
+    }
+  ]
+}
