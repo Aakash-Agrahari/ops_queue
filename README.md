@@ -1,6 +1,6 @@
 # QuickOps Ops Queue
 
-A small request triage and assignment app: Next.js (App Router), TypeScript, SQLite (libSQL: a local file, or Turso when hosted) and React.
+A small request triage and assignment app: Next.js (App Router), TypeScript, SQLite (Turso hosted) and React.
 
 ## Setup and run
 Requires **Node.js 22**.
@@ -13,12 +13,13 @@ npm run typecheck
 npm run build && npm start   # production mode
 ```
 
+## Deployment Link: https://ops-queue-pi.vercel.app/
+
 The database is created and seeded on first run at `data/quickops.db`. Delete it (server stopped) to reset.
 `DB_FILE` overrides the database location. No external service is needed locally.
 
 ## Deploy to Vercel
-Vercel cannot keep a local database file, so create a [Turso](https://turso.tech) database, then import
-this repository in Vercel and add `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` as environment variables.
+Vercel cannot keep a local database file, so I have created a [Turso](https://turso.tech) database, then import this repository in Vercel and add `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` as environment variables.
 The tables and seed data are created on the first request.
 
 ## API
@@ -53,8 +54,3 @@ capacity never increases, so a second run gives the same state.
 - `data/seed.json` was transcribed from the tables in the brief.
 
 **With more time:** add request completion, which frees agent capacity and lets waiting requests be assigned.
-
-## Submission notes
-- Screenshot or recording: _to add_
-- Incomplete items: _to confirm_ (no browser tests)
-- Time spent: _to fill in_
